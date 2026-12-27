@@ -88,6 +88,14 @@ h2{font-size:clamp(24px,4vw,32px);margin:0 0 6px;line-height:1.25}
 .cat .tag{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;border-radius:999px;padding:2px 11px}
 .tag-live{background:var(--brand-soft);color:var(--brand)}
 .tag-soon{background:var(--accent-soft);color:var(--accent)}
+.cat .examples{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.cat .examples i{font-style:normal;font-size:13.5px;font-weight:600;color:var(--muted);
+  background:var(--surface2);border-radius:999px;padding:3px 11px}
+.cat{position:relative}
+.cat .rank{position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:50%;
+  background:var(--accent-soft);color:var(--accent);font-weight:800;display:grid;place-items:center;font-size:15px}
+.cat-head{display:flex;flex-wrap:wrap;gap:10px;align-items:end;justify-content:space-between}
+.cat-head .btn{min-height:48px;padding:10px 18px;font-size:16px}
 
 /* Services */
 .svc-head{display:flex;flex-wrap:wrap;gap:10px;align-items:end;justify-content:space-between}
@@ -214,6 +222,8 @@ footer a:hover{color:var(--brand)}
       <button type="button" data-q="guest post">Guest Post</button>
       <button type="button" data-q="backlink">Backlinks</button>
       <button type="button" data-q="google">Google Business Profile</button>
+      <button type="button" data-q="seo audit">SEO Audit</button>
+      <button type="button" data-q="monthly seo">Monthly SEO</button>
       <button type="button" data-q="logo">Logo</button>
     </div>
     <div class="proof" aria-label="প্রতিষ্ঠাতার যাচাই করা অভিজ্ঞতা">
@@ -228,9 +238,14 @@ footer a:hover{color:var(--brand)}
 <main class="wrap">
 
   <section id="categories" aria-labelledby="catH">
-    <h2 id="catH">কোন ধরনের কাজ দরকার?</h2>
-    <p class="sub">একটি ক্যাটাগরি বেছে নিন। যেগুলোতে এখনো সেলার আসেনি, সেগুলো শীঘ্রই চালু হবে — আপনি সেলার হলে যোগ দিন।</p>
-    <div class="cats" id="catGrid"></div>
+    <div class="cat-head">
+      <div>
+        <h2 id="catH">সবচেয়ে চাহিদাসম্পন্ন 10টি ক্যাটাগরি</h2>
+        <p class="sub" style="margin-bottom:0">বাংলাদেশে ফ্রিল্যান্স কাজের চাহিদা অনুযায়ী সাজানো। SEO-তে এখনই সার্ভিস পাওয়া যাচ্ছে; বাকিগুলোতে যাচাই করা সেলার শীঘ্রই আসছেন — আপনি সেলার হলে যোগ দিন।</p>
+      </div>
+      <button type="button" class="btn btn-ghost" id="allCatBtn">সব সার্ভিস দেখুন</button>
+    </div>
+    <div class="cats" id="catGrid" style="margin-top:16px"></div>
   </section>
 
   <section id="services" aria-labelledby="svcH">
@@ -377,16 +392,35 @@ var ICONS = {
   logo:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>',
   web:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01"/></svg>',
   video:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none"/></svg>',
-  writing:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5Z"/></svg>'
+  writing:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5Z"/></svg>',
+  marketing:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-7v16L3 13v-2Z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>',
+  uiux:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>',
+  ai:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V4M8 4h8"/><circle cx="9.5" cy="13.5" r=".6" fill="currentColor"/><circle cx="14.5" cy="13.5" r=".6" fill="currentColor"/></svg>',
+  social:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5M16 5.5a3.5 3.5 0 0 1 0 6.5M18.5 15.3c1.7.7 2.7 2.2 3 4.7"/></svg>',
+  data:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14.5h18M9 9v11M15.5 9v11"/></svg>'
 };
 
 var CATEGORIES = [
-  {id:"seo",    name:"SEO ও লিংক বিল্ডিং", en:"SEO & Link Building", live:true},
-  {id:"gbp",    name:"Google Business Profile", en:"লোকাল ব্যবসার জন্য", live:true},
-  {id:"logo",   name:"লোগো ও ডিজাইন", en:"Logo & Design", live:false},
-  {id:"web",    name:"ওয়েবসাইট / WordPress", en:"Website & WordPress", live:false},
-  {id:"video",  name:"ভিডিও এডিটিং", en:"Video Editing", live:false},
-  {id:"writing",name:"লেখালেখি ও অনুবাদ", en:"Writing & Translation", live:false}
+  {id:"graphic",  rank:1,  name:"গ্রাফিক ডিজাইন", en:"Graphic Design", icon:"logo", live:false,
+   examples:["Logo Design","Business Card","Social Media Post","Banner Design"]},
+  {id:"video",    rank:2,  name:"ভিডিও এডিটিং", en:"Video Editing", icon:"video", live:false,
+   examples:["YouTube Video Editing","Reels / Shorts Editing","Subtitle যোগ করা","Intro / Outro"]},
+  {id:"marketing",rank:3,  name:"ডিজিটাল মার্কেটিং ও Facebook Ads", en:"Digital Marketing & Facebook Ads", icon:"marketing", live:false,
+   examples:["Facebook Ads Setup","Ad Campaign চালানো","Pixel Setup","Google Ads"]},
+  {id:"seo",      rank:4,  name:"SEO", en:"Search Engine Optimization", icon:"seo", live:true,
+   examples:["Guest Post","Backlinks","SEO Audit","Monthly SEO","Google Business Profile"]},
+  {id:"web",      rank:5,  name:"ওয়েব / WordPress ডেভেলপমেন্ট", en:"Web / WordPress Development", icon:"web", live:false,
+   examples:["WordPress Website","Landing Page","Website Speed Fix","Bug Fixing"]},
+  {id:"writing",  rank:6,  name:"কনটেন্ট রাইটিং", en:"Content Writing", icon:"writing", live:false,
+   examples:["Blog / Article Writing","বাংলা–English অনুবাদ","Product Description","CV Writing"]},
+  {id:"uiux",     rank:7,  name:"UI/UX ডিজাইন", en:"UI/UX Design", icon:"uiux", live:false,
+   examples:["Mobile App UI","Website UI","Figma Design","Prototype"]},
+  {id:"ai",       rank:8,  name:"AI অটোমেশন", en:"AI Automation", icon:"ai", live:false,
+   examples:["Chatbot Setup","Workflow Automation","Make / Zapier Automation","AI Content Workflow"]},
+  {id:"social",   rank:9,  name:"সোশ্যাল মিডিয়া ম্যানেজমেন্ট", en:"Social Media Management", icon:"social", live:false,
+   examples:["Facebook Page Management","Content Calendar","Post Scheduling","Comment / Message Reply"]},
+  {id:"data",     rank:10, name:"ডেটা এন্ট্রি ও ভার্চুয়াল অ্যাসিস্ট্যান্ট", en:"Data Entry & Virtual Assistant", icon:"data", live:false,
+   examples:["Data Entry","Excel / Google Sheets","Web Research","Email Management"]}
 ];
 
 var SERVICES = [
@@ -415,7 +449,7 @@ var SERVICES = [
     ]
   },
   {
-    id:"gbp", cat:"gbp", catLabel:"Google Business Profile",
+    id:"gbp", cat:"seo", catLabel:"SEO · Google Business Profile",
     title:"Google Business Profile Setup & Optimization",
     desc:"Google Maps ও Search-এ আপনার দোকান/ব্যবসা যেন ঠিকভাবে দেখায় — প্রোফাইল তৈরি, সাজানো ও অপটিমাইজ করা।",
     keywords:"google business profile gbp maps local seo গুগল প্রোফাইল লোকাল",
@@ -424,6 +458,78 @@ var SERVICES = [
       {name:"Basic", price:2500, features:["প্রোফাইল সেটআপ / অডিট","সঠিক ক্যাটাগরি ও তথ্য বসানো","ছবি ও বিবরণ সাজানো"]},
       {name:"Standard", price:5000, features:["সম্পূর্ণ সেটআপ ও অপটিমাইজেশন","ক্যাটাগরি, সার্ভিস ও ছবি সাজানো","প্রথম পোস্ট তৈরি করে দেওয়া","রিভিউ চাওয়ার সহজ উপায়"]},
       {name:"Premium", price:10000, features:["সম্পূর্ণ সেটআপ ও অপটিমাইজেশন","ক্যাটাগরি, সার্ভিস ও ছবি সাজানো","পোস্ট ও রিভিউ উত্তরের টেমপ্লেট","1 মাসের নির্দেশনা ও সাপোর্ট"]}
+    ]
+  },
+  {
+    id:"niche-edits", cat:"seo", catLabel:"SEO · Link Building",
+    title:"Niche Edit Backlink Service",
+    desc:"আগে থেকে প্রকাশিত প্রাসঙ্গিক আর্টিকেলে আপনার ওয়েবসাইটের লিংক বসানো (niche edit / link insertion) — নতুন পোস্টের অপেক্ষা ছাড়াই মানসম্মত লিংক।",
+    keywords:"niche edit link insertion backlink seo নিশ এডিট ব্যাকলিংক",
+    note:"ওয়েবসাইটের নিজস্ব ফি থাকলে আলাদা — অর্ডারের আগে জানানো হবে। র‍্যাংকিংয়ের গ্যারান্টি নয়।",
+    packages:[
+      {name:"Basic", price:4200, features:["1টি niche edit লিংক","প্রাসঙ্গিক আর্টিকেল বাছাই","স্বাভাবিক anchor text","লাইভ লিংকের রিপোর্ট"]},
+      {name:"Standard", price:7800, features:["2টি niche edit লিংক","প্রাসঙ্গিক আর্টিকেল বাছাই","স্বাভাবিক anchor text","লাইভ লিংকের বিস্তারিত রিপোর্ট","1 বার রিভিশন"]},
+      {name:"Premium", price:11400, features:["3টি niche edit লিংক","ভালো মানের ওয়েবসাইটে অগ্রাধিকার","স্বাভাবিক anchor text","বিস্তারিত রিপোর্ট ও পরামর্শ","2 বার রিভিশন"]}
+    ]
+  },
+  {
+    id:"local-citations", cat:"seo", catLabel:"SEO · Local SEO",
+    title:"Local Citations Service",
+    desc:"বিশ্বস্ত ডিরেক্টরি ও লোকাল ওয়েবসাইটে আপনার ব্যবসার নাম, ঠিকানা ও ফোন নম্বর (NAP) একইভাবে বসানো — লোকাল সার্চে আস্থা বাড়াতে।",
+    keywords:"local citations local seo nap directory লোকাল সাইটেশন ডিরেক্টরি",
+    note:"সব citation-এর লিংকসহ রিপোর্ট দেওয়া হবে। Google র‍্যাংকিংয়ের গ্যারান্টি নয়।",
+    packages:[
+      {name:"Basic", price:4200, features:["20টি local citation","সঠিক NAP তথ্য বসানো","সব লিংকের রিপোর্ট"]},
+      {name:"Standard", price:7800, features:["40টি local citation","সঠিক NAP তথ্য বসানো","ডুপ্লিকেট যাচাই","সব লিংকের বিস্তারিত রিপোর্ট"]},
+      {name:"Premium", price:11400, features:["70টি local citation","সঠিক NAP তথ্য বসানো","ডুপ্লিকেট যাচাই ও সংশোধনের পরামর্শ","বিস্তারিত রিপোর্ট ও পরামর্শ"]}
+    ]
+  },
+  {
+    id:"seo-audit", cat:"seo", catLabel:"SEO · Audit",
+    title:"Complete SEO Audit Service",
+    desc:"আপনার ওয়েবসাইটের টেকনিক্যাল, on-page ও কনটেন্ট সমস্যাগুলো খুঁজে বের করে সহজ বাংলায় বোঝানো রিপোর্ট — কী আগে ঠিক করবেন, তার পরিষ্কার তালিকা।",
+    keywords:"seo audit website audit technical seo অডিট ওয়েবসাইট চেক",
+    note:"রিপোর্টে সমস্যা ও সমাধানের দিকনির্দেশনা থাকবে; র‍্যাংকিংয়ের গ্যারান্টি নয়।",
+    packages:[
+      {name:"Basic", price:4200, features:["টেকনিক্যাল SEO যাচাই","On-page সমস্যার তালিকা","সহজ ভাষায় রিপোর্ট"]},
+      {name:"Standard", price:7800, features:["টেকনিক্যাল + on-page সম্পূর্ণ অডিট","কনটেন্ট ও internal link যাচাই","অগ্রাধিকার অনুযায়ী action plan","সহজ ভাষায় বিস্তারিত রিপোর্ট"]},
+      {name:"Premium", price:11400, features:["সম্পূর্ণ SEO অডিট","প্রতিযোগী ওয়েবসাইটের সঙ্গে তুলনা","অগ্রাধিকার অনুযায়ী action plan","WhatsApp/কলে রিপোর্ট বুঝিয়ে দেওয়া"]}
+    ]
+  },
+  {
+    id:"keyword-research", cat:"seo", catLabel:"SEO · Keyword Research",
+    title:"Keyword Research Service",
+    desc:"আপনার ব্যবসার জন্য মানুষ Google-এ যা লিখে খোঁজে, সেই keyword খুঁজে বের করে সাজিয়ে দেওয়া — কোন পেজে কোন keyword ব্যবহার করবেন, তাও জানা যাবে।",
+    keywords:"keyword research seo keywords কিওয়ার্ড রিসার্চ",
+    note:"Keyword-এর তালিকা ও ব্যবহারের নির্দেশনা দেওয়া হবে; র‍্যাংকিংয়ের গ্যারান্টি নয়।",
+    packages:[
+      {name:"Basic", price:4200, features:["50টি keyword","Search intent অনুযায়ী ভাগ করা","সহজ তালিকা (sheet)"]},
+      {name:"Standard", price:7800, features:["100টি keyword","Search intent অনুযায়ী ভাগ করা","কোন পেজে কোন keyword — নির্দেশনা","সহজ তালিকা (sheet)"]},
+      {name:"Premium", price:11400, features:["200টি keyword","Search intent অনুযায়ী ভাগ করা","পেজ অনুযায়ী keyword পরিকল্পনা","কনটেন্ট আইডিয়াসহ বিস্তারিত তালিকা"]}
+    ]
+  },
+  {
+    id:"onpage-wordpress", cat:"seo", catLabel:"SEO · On-Page SEO",
+    title:"On-Page WordPress SEO Service",
+    desc:"আপনার WordPress ওয়েবসাইটের পেজগুলো Google-এর জন্য ঠিকভাবে সাজানো — title, meta description, heading, ছবির alt text ও internal link।",
+    keywords:"on page seo wordpress optimization ওয়ার্ডপ্রেস এসইও অপটিমাইজেশন",
+    note:"কাজের আগে ও পরে কী বদলানো হলো, তার তালিকা দেওয়া হবে। র‍্যাংকিংয়ের গ্যারান্টি নয়।",
+    packages:[
+      {name:"Basic", price:4200, features:["5টি পেজের on-page SEO","Title ও meta description ঠিক করা","Heading ও ছবির alt text সাজানো"]},
+      {name:"Standard", price:7800, features:["10টি পেজের on-page SEO","Title ও meta description ঠিক করা","Heading, alt text ও internal link","কাজের বিস্তারিত তালিকা"]},
+      {name:"Premium", price:11400, features:["20টি পেজের on-page SEO","Title ও meta description ঠিক করা","Heading, alt text ও internal link","কাজের তালিকা ও পরবর্তী পরামর্শ"]}
+    ]
+  },
+  {
+    id:"monthly-seo", cat:"seo", catLabel:"SEO · Monthly Package", period:"/মাস",
+    title:"Monthly SEO Package",
+    desc:"প্রতি মাসে নিয়মিত SEO কাজ — on-page উন্নতি, মানসম্মত লিংক বিল্ডিং ও মাস শেষে সহজ রিপোর্ট। ছোট ব্যবসা ও স্টার্টআপের জন্য।",
+    keywords:"monthly seo package seo retainer মাসিক এসইও প্যাকেজ",
+    note:"প্রতি মাসের কাজের রিপোর্ট দেওয়া হবে। কোনো মাসেই র‍্যাংকিংয়ের গ্যারান্টি নয় — সৎ ও নিয়মিত কাজই প্রতিশ্রুতি।",
+    packages:[
+      {name:"Basic", price:12000, features:["প্রতি মাসে on-page উন্নতি","মানসম্মত লিংক বিল্ডিং","মাস শেষে সহজ রিপোর্ট","WhatsApp-এ সাপোর্ট"]},
+      {name:"Standard", price:24000, features:["প্রতি মাসে on-page + কনটেন্ট নির্দেশনা","বেশি লিংক বিল্ডিং (guest post / niche edit)","Google Business Profile যত্ন","বিস্তারিত মাসিক রিপোর্ট","WhatsApp-এ অগ্রাধিকার সাপোর্ট"]},
+      {name:"Premium", price:36000, features:["সম্পূর্ণ মাসিক SEO ব্যবস্থাপনা","সবচেয়ে বেশি লিংক বিল্ডিং","কনটেন্ট পরিকল্পনা ও GBP যত্ন","বিস্তারিত রিপোর্ট ও মাসিক আলোচনা","WhatsApp-এ অগ্রাধিকার সাপোর্ট"]}
     ]
   }
 ];
@@ -438,17 +544,16 @@ var searchInput = document.getElementById("searchInput");
 function fmt(n){ return "৳" + n.toLocaleString("en-IN"); }
 
 function renderCats(){
-  var all = [{id:"all",name:"সব সার্ভিস",en:"All Services",live:true}].concat(CATEGORIES);
-  catGrid.innerHTML = all.map(function(c){
-    var icon = c.id==="all"
-      ? '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>'
-      : ICONS[c.id];
-    var tag = c.id==="all" ? "" :
-      (c.live ? '<span class="tag tag-live">এখন পাওয়া যাচ্ছে</span>'
-              : '<span class="tag tag-soon">শীঘ্রই আসছে</span>');
-    return '<button type="button" class="cat" data-cat="'+c.id+'" aria-pressed="'+(state.cat===c.id)+'">'
-      + '<span class="ic" aria-hidden="true">'+icon+'</span>'
-      + '<b>'+c.name+'</b><span class="en">'+c.en+'</span><br>'+tag+'</button>';
+  catGrid.innerHTML = CATEGORIES.map(function(c){
+    var tag = c.live ? '<span class="tag tag-live">এখন পাওয়া যাচ্ছে</span>'
+                     : '<span class="tag tag-soon">সেলার শীঘ্রই আসছেন</span>';
+    var examples = c.examples
+      ? '<span class="examples">'+c.examples.map(function(x){return '<i>'+x+'</i>';}).join("")+'</span>'
+      : "";
+    return '<button type="button" class="cat" data-cat="'+c.id+'" aria-pressed="'+(state.cat===c.id)+'" aria-label="'+c.rank+' নম্বর ক্যাটাগরি: '+c.name+'">'
+      + '<span class="rank en" aria-hidden="true">'+c.rank+'</span>'
+      + '<span class="ic" aria-hidden="true">'+ICONS[c.icon]+'</span>'
+      + '<b>'+c.name+'</b><span class="en">'+c.en+'</span>'+examples+'<br>'+tag+'</button>';
   }).join("");
   catGrid.querySelectorAll(".cat").forEach(function(btn){
     btn.addEventListener("click", function(){
@@ -483,11 +588,11 @@ function setPackage(card, s, i){
   card.querySelectorAll(".tabs button").forEach(function(b,j){
     b.setAttribute("aria-selected", String(j===i));
   });
-  card.querySelector(".p-price").textContent = fmt(p.price);
-  card.querySelector(".p-name").textContent = p.name + " প্যাকেজ";
+  card.querySelector(".p-price").textContent = fmt(p.price) + (s.period || "");
+  card.querySelector(".p-name").textContent = p.name + " প্যাকেজ" + (s.period ? " · প্রতি মাসে" : "");
   card.querySelector(".feat").innerHTML = p.features.map(function(f){return "<li>"+f+"</li>";}).join("");
   var msg = "আসসালামু আলাইকুম, আমি কাজবন্ধু থেকে এই সার্ভিসটি অর্ডার করতে চাই:\n"
-    + s.title + " — " + p.name + " প্যাকেজ (" + fmt(p.price) + ")\nবিস্তারিত জানাবেন প্লিজ।";
+    + s.title + " — " + p.name + " প্যাকেজ (" + fmt(p.price) + (s.period || "") + ")\nবিস্তারিত জানাবেন প্লিজ।";
   card.querySelector(".order").href = waLink(msg);
 }
 
@@ -517,8 +622,9 @@ function renderServices(){
       document.getElementById("emptyTitle").textContent = "“" + state.q.trim() + "” — এমন সার্ভিস পাওয়া যায়নি";
       document.getElementById("emptyText").textContent = "অন্য শব্দে খুঁজে দেখুন, অথবা WhatsApp-এ জানান কী কাজ দরকার — আমরা সাহায্য করার চেষ্টা করব।";
     } else if(catObj){
-      document.getElementById("emptyTitle").textContent = catObj.name + " — শীঘ্রই আসছে";
-      document.getElementById("emptyText").textContent = "এই ক্যাটাগরিতে যাচাই করা সেলার যোগ করা হচ্ছে। আপনার এই কাজটি দরকার হলে WhatsApp-এ জানান — অথবা আপনি এই কাজের সেলার হলে প্রথমদের একজন হয়ে যোগ দিন।";
+      document.getElementById("emptyTitle").textContent = catObj.name + " — সেলার শীঘ্রই আসছেন";
+      document.getElementById("emptyText").textContent = "এই ক্যাটাগরিতে " + (catObj.examples ? catObj.examples.join(", ") + " — এমন সার্ভিস আসবে। " : "")
+        + "যাচাই করা সেলার যোগ করা হচ্ছে। আপনার এই কাজটি দরকার হলে WhatsApp-এ জানান — অথবা আপনি এই কাজের সেলার হলে প্রথমদের একজন হয়ে যোগ দিন।";
     }
   }
 }
@@ -537,6 +643,11 @@ document.querySelectorAll(".popular button").forEach(function(b){
     renderCats(); renderServices();
     document.getElementById("services").scrollIntoView({behavior:"smooth"});
   });
+});
+document.getElementById("allCatBtn").addEventListener("click", function(){
+  state.cat = "all"; state.q = ""; searchInput.value = "";
+  renderCats(); renderServices();
+  document.getElementById("services").scrollIntoView({behavior:"smooth"});
 });
 document.getElementById("playBtn").addEventListener("click", function(){
   document.getElementById("videoMsg").hidden = false;
