@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="KajBondhu BD — বাংলাদেশের সার্ভিস মার্কেটপ্লেস। SEO, Google Business Profile, Logo, Website, Video ও Writing সার্ভিস টাকায়, বাংলায় সাহায্যসহ।" />
+<link rel="icon" href="data:," />
+<title>কাজবন্ধু KajBondhu BD — বাংলাদেশের সার্ভিস মার্কেটপ্লেস</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f5; --surface:#ffffff; --surface2:#eaf2ee; --ink:#12241c; --muted:#52665c;
+  --line:#d8e4dd; --brand:#0a6b4f; --brand-dark:#074c38; --brand-soft:#dff0e8;
+  --accent:#e4572e; --accent-soft:#fdeae3; --gold:#c98a12; --wa:#1faa55;
+  --shadow:0 10px 30px rgba(10,60,44,.10); --radius:18px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0d1713;--surface:#16231d;--surface2:#1c2e26;--ink:#edf5f0;--muted:#a7bcb1;
+  --line:#2a3f35;--brand:#2fbd8b;--brand-dark:#25a578;--brand-soft:#17362a;
+  --accent:#ff8a5f;--accent-soft:#3a241b;--gold:#e8b84b;--shadow:0 10px 30px rgba(0,0,0,.35);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hind Siliguri",system-ui,sans-serif;font-size:17px;line-height:1.55;
+  padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));}
+.en{font-family:Poppins,"Hind Siliguri",sans-serif}
+a{color:var(--brand)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+button,input,summary{min-height:44px;font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+
+/* Header */
+header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--surface) 92%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;padding:10px 0}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-height:44px}
+.mark{width:42px;height:42px;border-radius:12px;background:var(--brand);color:#fff;flex:none;
+  display:grid;place-items:center;font-weight:700;font-size:22px}
+.logo b{font-size:22px;line-height:1.1;display:block}
+.logo small{display:block;color:var(--muted);font-size:12.5px;line-height:1.2}
+nav{margin-left:auto;display:flex;gap:4px;align-items:center}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:10px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:var(--surface2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;
+  text-decoration:none;font-weight:700;border-radius:14px;padding:13px 22px;font-size:17px;min-height:52px}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-brand{background:var(--brand);color:#fff}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
+.btn:active{transform:translateY(1px)}
+nav .btn{min-height:44px;padding:9px 16px;font-size:15.5px}
+@media(max-width:720px){nav a:not(.btn){display:none}.logo small{display:none}}
+
+/* Hero */
+.hero{background:linear-gradient(150deg,var(--brand-dark),var(--brand) 70%);color:#fff;
+  border-radius:0 0 28px 28px;padding:38px 0 34px}
+.hero h1{font-size:clamp(30px,6vw,48px);line-height:1.18;margin:0 0 10px;font-weight:700}
+.hero h1 .hl{color:#ffd98a}
+.hero p.lead{margin:0 0 22px;font-size:clamp(17px,2.6vw,20px);color:#e6f3ec;max-width:640px}
+.search{display:flex;gap:8px;background:#fff;border-radius:16px;padding:6px;max-width:680px;box-shadow:var(--shadow)}
+.search input{flex:1;min-width:0;border:0;background:transparent;color:#12241c;padding:8px 12px;font-size:17px;outline:none}
+.search button{background:var(--accent);color:#fff;border:0;border-radius:12px;padding:10px 22px;font-weight:700;cursor:pointer;min-height:48px}
+.popular{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:#d8ece2;font-size:15px}
+.popular button{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35);
+  border-radius:999px;padding:7px 15px;cursor:pointer;min-height:40px;font-weight:600}
+.proof{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25)}
+.proof div b{font-size:24px;display:block;line-height:1.15}
+.proof div span{color:#cfe7da;font-size:14.5px}
+
+section{padding:40px 0 6px}
+h2{font-size:clamp(24px,4vw,32px);margin:0 0 6px;line-height:1.25}
+.sub{color:var(--muted);margin:0 0 20px;max-width:680px}
+
+/* Categories */
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:760px){.cats{grid-template-columns:repeat(2,1fr)}}
+.cat{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);
+  padding:18px;text-align:left;cursor:pointer;color:var(--ink);width:100%}
+.cat:hover{border-color:var(--brand)}
+.cat[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-soft)}
+.cat .ic{width:46px;height:46px;border-radius:13px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;margin-bottom:10px}
+.cat b{font-size:18px;display:block;line-height:1.3}
+.cat span{color:var(--muted);font-size:14.5px}
+.cat .tag{display:inline-block;margin-top:8px;font-size:13px;font-weight:700;border-radius:999px;padding:2px 11px}
+.tag-live{background:var(--brand-soft);color:var(--brand)}
+.tag-soon{background:var(--accent-soft);color:var(--accent)}
+
+/* Services */
+.svc-head{display:flex;flex-wrap:wrap;gap:10px;align-items:end;justify-content:space-between}
+.count{color:var(--muted);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin-top:16px}
+@media(max-width:400px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);
+  padding:22px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.card .catline{font-size:13.5px;font-weight:700;color:var(--brand);letter-spacing:.02em;text-transform:uppercase}
+.card h3{margin:6px 0 8px;font-size:21px;line-height:1.35}
+.card p.desc{margin:0 0 14px;color:var(--muted)}
+.seller{display:flex;align-items:center;gap:10px;padding:12px 0;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);margin-bottom:14px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--brand);color:#fff;flex:none;
+  display:grid;place-items:center;font-weight:700;font-size:18px}
+.seller b{display:block;line-height:1.25}
+.seller span{color:var(--muted);font-size:14px}
+.verified{margin-left:auto;background:var(--brand-soft);color:var(--brand);font-weight:700;
+  font-size:13px;border-radius:999px;padding:3px 11px;white-space:nowrap}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--surface2);border-radius:13px;padding:5px}
+.tabs button{border:0;background:transparent;color:var(--muted);font-weight:700;border-radius:9px;
+  padding:9px 4px;cursor:pointer;min-height:44px;font-size:15px}
+.tabs button[aria-selected="true"]{background:var(--surface);color:var(--brand);box-shadow:0 2px 8px rgba(0,0,0,.10)}
+.price{display:flex;align-items:baseline;gap:8px;margin:16px 0 4px}
+.price b{font-size:32px;line-height:1}
+.price span{color:var(--muted);font-size:14.5px}
+ul.feat{margin:8px 0 18px;padding:0;list-style:none}
+ul.feat li{padding:5px 0 5px 30px;position:relative}
+ul.feat li::before{content:"✓";position:absolute;left:2px;color:var(--brand);font-weight:800}
+.card .btn{margin-top:auto;width:100%}
+.note{font-size:14px;color:var(--muted);margin:10px 0 0;text-align:center}
+.empty{background:var(--surface);border:1.5px dashed var(--line);border-radius:var(--radius);
+  padding:34px 22px;text-align:center;margin-top:16px}
+.empty h3{margin:0 0 8px;font-size:21px}
+.empty p{color:var(--muted);margin:0 auto 18px;max-width:480px}
+[hidden]{display:none!important}
+
+/* Steps / trust */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:460px){.steps{grid-template-columns:1fr}}
+.step{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);padding:20px}
+.step .n{width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;
+  display:grid;place-items:center;font-size:18px;margin-bottom:12px}
+.step b{font-size:18px;display:block;margin-bottom:4px}
+.step p{margin:0;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.panel{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);padding:24px}
+.panel h3{margin:0 0 10px;font-size:21px}
+.panel p{color:var(--muted);margin:0 0 12px}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.pay span{border:1.5px solid var(--line);border-radius:999px;padding:7px 16px;font-weight:700;background:var(--surface2)}
+.soon-note{background:var(--accent-soft);color:var(--ink);border-radius:12px;padding:12px 15px;font-size:15px;margin:0}
+
+/* Video */
+.video{position:relative;border-radius:var(--radius);overflow:hidden;background:linear-gradient(140deg,var(--brand-dark),#0d3b2c);
+  min-height:300px;display:grid;place-items:center;color:#fff;text-align:center;padding:32px 24px}
+.video button{width:76px;height:76px;border-radius:50%;border:0;background:var(--accent);color:#fff;
+  font-size:28px;cursor:pointer;display:grid;place-items:center;margin:0 auto 14px}
+.video b{font-size:21px;display:block}
+.video span{color:#cfe7da}
+.video .vmsg{margin-top:12px;background:rgba(255,255,255,.14);border-radius:12px;padding:10px 16px}
+
+/* Seller CTA */
+.cta{background:linear-gradient(140deg,var(--brand-dark),var(--brand));color:#fff;border-radius:24px;
+  padding:32px 26px;display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+.cta h2{color:#fff;margin-bottom:6px}
+.cta p{margin:0;color:#e0f0e7;max-width:560px}
+.cta .btn{margin-left:auto;background:#fff;color:var(--brand-dark)}
+@media(max-width:700px){.cta .btn{margin-left:0;width:100%}}
+
+/* FAQ */
+details{background:var(--surface);border:1.5px solid var(--line);border-radius:14px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;font-size:17.5px;padding:16px 20px;list-style:none;
+  display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--brand);flex:none;line-height:1}
+details[open] summary::after{content:"−"}
+details .a{padding:0 20px 18px;color:var(--muted)}
+details .a p{margin:0}
+
+footer{margin-top:48px;border-top:1px solid var(--line);padding:28px 0 10px;color:var(--muted)}
+footer .cols{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}
+footer b{color:var(--ink)}
+footer a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;min-height:40px;padding:4px 2px}
+footer a:hover{color:var(--brand)}
+.fine{font-size:14px;margin-top:18px}
+
+.float-wa{position:fixed;right:16px;z-index:50;
+  bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:var(--wa);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;
+  padding:14px 22px;min-height:54px;display:inline-flex;align-items:center;gap:9px;
+  box-shadow:0 12px 28px rgba(20,120,60,.35);font-size:16.5px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:active{transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="কাজবন্ধু হোম">
+      <span class="mark" aria-hidden="true">ক</span>
+      <span><b>কাজবন্ধু</b><small class="en">KajBondhu BD — বাংলাদেশের সার্ভিস মার্কেটপ্লেস</small></span>
+    </a>
+    <nav aria-label="প্রধান মেনু">
+      <a href="#categories">ক্যাটাগরি</a>
+      <a href="#services">সার্ভিস</a>
+      <a href="#how">কীভাবে কাজ করে</a>
+      <a href="#faq">জিজ্ঞাসা</a>
+      <a class="btn btn-wa" href="https://wa.me/8801843680972?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%95%E0%A6%BE%E0%A6%9C%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp সাহায্য</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <h1>দরকারি কাজের জন্য<br><span class="hl">বিশ্বস্ত মানুষ</span>, টাকায় দাম।</h1>
+    <p class="lead">SEO, Google Business Profile, লোগো, ওয়েবসাইট, ভিডিও আর লেখালেখির সার্ভিস — বাংলায় বুঝে, সহজে অর্ডার করুন। প্রতিটি সার্ভিসের দাম আগেই পরিষ্কার।</p>
+    <form class="search" id="searchForm" role="search">
+      <input id="searchInput" type="search" placeholder="কী কাজ দরকার? যেমন: guest post, logo, Google profile…" aria-label="সার্ভিস খুঁজুন" autocomplete="off">
+      <button type="submit">খুঁজুন</button>
+    </form>
+    <div class="popular"><span>জনপ্রিয়:</span>
+      <button type="button" data-q="guest post">Guest Post</button>
+      <button type="button" data-q="backlink">Backlinks</button>
+      <button type="button" data-q="google">Google Business Profile</button>
+      <button type="button" data-q="logo">Logo</button>
+    </div>
+    <div class="proof" aria-label="প্রতিষ্ঠাতার যাচাই করা অভিজ্ঞতা">
+      <div><b class="en">Level 2</b><span>SEOClerks সেলার (RahmanDay)</span></div>
+      <div><b class="en">63</b><span>সম্পন্ন সেলস SEOClerks-এ</span></div>
+      <div><b class="en">4.8/5</b><span>ক্রেতাদের দেওয়া রেটিং</span></div>
+      <div><b>বাংলা</b><span>সাহায্য ও সাপোর্ট বাংলায়</span></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="categories" aria-labelledby="catH">
+    <h2 id="catH">কোন ধরনের কাজ দরকার?</h2>
+    <p class="sub">একটি ক্যাটাগরি বেছে নিন। যেগুলোতে এখনো সেলার আসেনি, সেগুলো শীঘ্রই চালু হবে — আপনি সেলার হলে যোগ দিন।</p>
+    <div class="cats" id="catGrid"></div>
+  </section>
+
+  <section id="services" aria-labelledby="svcH">
+    <div class="svc-head">
+      <div>
+        <h2 id="svcH">এখন পাওয়া যাচ্ছে</h2>
+        <p class="sub" style="margin-bottom:0">প্রতিটি সার্ভিসে Basic, Standard ও Premium — তিনটি প্যাকেজ। প্যাকেজ বেছে WhatsApp-এ অর্ডার করুন।</p>
+      </div>
+      <span class="count" id="resultCount" role="status"></span>
+    </div>
+    <div class="grid" id="svcGrid"></div>
+    <div class="empty" id="emptyState" hidden>
+      <h3 id="emptyTitle">এই ক্যাটাগরিতে এখনো সার্ভিস নেই</h3>
+      <p id="emptyText">আমরা ধীরে ধীরে যাচাই করা সেলার যোগ করছি। আপনার এই কাজটি দরকার হলে WhatsApp-এ জানান — অথবা আপনি এই কাজের সেলার হলে প্রথমদের একজন হয়ে যোগ দিন।</p>
+      <a class="btn btn-wa" href="https://wa.me/8801843680972?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%B0%20%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF%20%E0%A6%95%E0%A6%BE%E0%A6%9C%20%E0%A6%A6%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%20%E0%A6%86%E0%A6%9B%E0%A7%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ জানান</a>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="howH">
+    <h2 id="howH">কীভাবে অর্ডার করবেন</h2>
+    <p class="sub">মাত্র চারটি সহজ ধাপ। কোনো জটিল ফর্ম নেই।</p>
+    <div class="steps">
+      <div class="step"><div class="n">১</div><b>সার্ভিস বেছে নিন</b><p>ক্যাটাগরি বা সার্চ থেকে দরকারি সার্ভিস ও প্যাকেজ বেছে নিন। দাম আগেই দেখা যাবে।</p></div>
+      <div class="step"><div class="n">২</div><b>WhatsApp-এ অর্ডার</b><p>অর্ডার বোতামে চাপ দিলেই WhatsApp খুলবে, সার্ভিসের নামসহ। বাংলায় কথা বলে সব ঠিক করুন।</p></div>
+      <div class="step"><div class="n">৩</div><b>কাজ বুঝে নিন</b><p>নির্ধারিত সময়ে কাজ ডেলিভারি পাবেন। কিছু বদলাতে হলে প্যাকেজ অনুযায়ী রিভিশন থাকবে।</p></div>
+      <div class="step"><div class="n">৪</div><b>সন্তুষ্ট হয়ে মূল্যায়ন</b><p>কাজ পছন্দ হলে সৎ রিভিউ দিন। আপনার রিভিউই পরের ক্রেতাকে সাহায্য করবে।</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="trustH">
+    <h2 id="trustH">ক্রেতার সুরক্ষা ও পেমেন্ট</h2>
+    <p class="sub">আস্থাই এই মার্কেটপ্লেসের ভিত্তি। তাই নিয়মগুলো পরিষ্কার করে বলা আছে।</p>
+    <div class="two">
+      <div class="panel">
+        <h3>🛡 ক্রেতা সুরক্ষা</h3>
+        <p>প্রতিটি সেলার যাচাই করে অনুমোদন দেওয়া হয়। ভুয়া রিভিউ বা ভুয়া অর্ডার এখানে চলবে না — শুধু আসল ক্রেতার আসল মূল্যায়ন।</p>
+        <p>কাজ প্রতিশ্রুতি অনুযায়ী না হলে প্রথমে সেলারের সঙ্গে সমাধানের চেষ্টা, না হলে কাজবন্ধু টিমের কাছে অভিযোগ জানানোর সুযোগ থাকবে। রিফান্ড ও বিরোধ নিষ্পত্তির নিয়ম বাংলায় লিখিত থাকবে।</p>
+        <p style="margin-bottom:0">কোনো সার্ভিসেই ফলাফলের গ্যারান্টি দেওয়া হয় না — যেমন Google র‍্যাংকিং। যা দেওয়া হবে, তা আগেই পরিষ্কার করে বলা হবে।</p>
+      </div>
+      <div class="panel">
+        <h3>💳 পেমেন্ট</h3>
+        <p>বাংলাদেশের ক্রেতাদের জন্য পরিচিত মাধ্যমেই পেমেন্টের ব্যবস্থা আসছে:</p>
+        <div class="pay" aria-label="পরিকল্পিত পেমেন্ট মাধ্যম">
+          <span class="en">bKash</span><span class="en">Nagad</span><span class="en">Rocket</span>
+          <span>ব্যাংক</span><span class="en">Payoneer</span>
+        </div>
+        <p class="soon-note"><b>এখনো অনলাইন পেমেন্ট চালু হয়নি।</b> প্রয়োজনীয় আইনি কাগজপত্র সম্পন্ন করে নিরাপদ মাধ্যমে পেমেন্ট চালু করা হবে। ততদিন অর্ডার ও পেমেন্টের বিষয়ে WhatsApp-এ সরাসরি কথা বলে নিন — অচেনা কারো ব্যক্তিগত নম্বরে টাকা পাঠাবেন না।</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="videoH">
+    <h2 id="videoH">ভিডিওতে দেখুন</h2>
+    <p class="sub">বাংলায় ধারাভাষ্যসহ পরিচিতি ভিডিও আসছে — কাজবন্ধু কীভাবে কাজ করে, এক মিনিটে বুঝে নিন।</p>
+    <div class="video">
+      <div>
+        <button type="button" id="playBtn" aria-label="ভিডিও চালান">▶</button>
+        <b>কাজবন্ধু পরিচিতি ভিডিও</b>
+        <span>বাংলা ধারাভাষ্য · শীঘ্রই আসছে</span>
+        <p class="vmsg" id="videoMsg" hidden>ভিডিওটি এখনো তৈরি হয়নি। তৈরি হলে এখানেই দেখতে পাবেন। ততক্ষণ কোনো প্রশ্ন থাকলে WhatsApp-এ জিজ্ঞেস করুন।</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sellerH">
+    <div class="cta">
+      <div>
+        <h2 id="sellerH">আপনি কি সেলার হিসেবে যোগ দিতে চান?</h2>
+        <p>লোগো ডিজাইন, ওয়েবসাইট, ভিডিও এডিটিং, লেখালেখি বা অন্য কোনো দক্ষতা থাকলে কাজবন্ধুতে সার্ভিস দিন। শুরুর দিকে কমিশন কম রাখা হবে, আর প্রতিটি সার্ভিস অনুমোদনের পরই প্রকাশ পাবে।</p>
+      </div>
+      <a class="btn" href="https://wa.me/8801843680972?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%95%E0%A6%BE%E0%A6%9C%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81%E0%A6%A4%E0%A7%87%20%E0%A6%B8%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A6%B0%20%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A7%87%20%E0%A6%AF%E0%A7%8B%E0%A6%97%20%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">সেলার হতে WhatsApp করুন</a>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqH">
+    <h2 id="faqH">সাধারণ জিজ্ঞাসা</h2>
+    <p class="sub">আরও কিছু জানার থাকলে WhatsApp-এ জিজ্ঞেস করুন, বাংলায় উত্তর পাবেন।</p>
+    <details>
+      <summary>কাজবন্ধুতে কীভাবে অর্ডার করব?</summary>
+      <div class="a"><p>পছন্দের সার্ভিস ও প্যাকেজ বেছে “WhatsApp-এ অর্ডার করুন” বোতামে চাপ দিন। WhatsApp-এ সার্ভিসের নামসহ বার্তা তৈরি হয়ে যাবে — পাঠালেই আমরা বাংলায় কথা বলে কাজের বিবরণ ও সময় ঠিক করে নেব।</p></div>
+    </details>
+    <details>
+      <summary>পেমেন্ট কীভাবে করব? বিকাশে দেওয়া যাবে?</summary>
+      <div class="a"><p>bKash, Nagad, Rocket, ব্যাংক ও Payoneer — এই মাধ্যমগুলো চালুর পরিকল্পনা আছে। আইনি কাগজপত্র সম্পন্ন না হওয়া পর্যন্ত অনলাইন পেমেন্ট চালু হচ্ছে না। ততদিন পেমেন্টের বিষয়ে WhatsApp-এ সরাসরি কথা বলে নিশ্চিত হয়ে নিন।</p></div>
+    </details>
+    <details>
+      <summary>দাম কি টাকায়? পরে বাড়তি খরচ আসবে?</summary>
+      <div class="a"><p>হ্যাঁ, সব প্যাকেজের দাম বাংলাদেশি টাকায় (৳)। Guest post সার্ভিসে ওয়েবসাইটের নিজস্ব ফি থাকলে তা আলাদা — অর্ডারের আগেই তা পরিষ্কার করে জানানো হবে, লুকানো খরচ নয়।</p></div>
+    </details>
+    <details>
+      <summary>কাজ পছন্দ না হলে কী হবে?</summary>
+      <div class="a"><p>প্যাকেজ অনুযায়ী রিভিশনের সুযোগ থাকবে। তাতেও সমাধান না হলে কাজবন্ধু টিমের কাছে অভিযোগ জানাতে পারবেন। প্রতিশ্রুতি অনুযায়ী কাজ না হলে রিফান্ডের নিয়ম বাংলায় লিখিত থাকবে।</p></div>
+    </details>
+    <details>
+      <summary>SEO সার্ভিসে কি Google-এ প্রথম পেজের গ্যারান্টি আছে?</summary>
+      <div class="a"><p>না। কোনো সৎ SEO সেলার র‍্যাংকিংয়ের গ্যারান্টি দিতে পারে না, আমরাও দিই না। আমরা যা দেব — মানসম্মত লিংক, সঠিক অপটিমাইজেশন ও পরিষ্কার রিপোর্ট — তা আগেই বলে দেওয়া হবে।</p></div>
+    </details>
+    <details>
+      <summary>আমি সেলার হতে চাই। কী করতে হবে?</summary>
+      <div class="a"><p>“সেলার হতে WhatsApp করুন” বোতামে চাপ দিয়ে আপনার দক্ষতা ও আগের কাজের নমুনা পাঠান। যাচাই ও অনুমোদনের পর আপনার সার্ভিস প্রকাশ পাবে। শুরুর দিকে কমিশন কম রাখার পরিকল্পনা আছে।</p></div>
+    </details>
+    <details>
+      <summary>রিভিউগুলো কি আসল?</summary>
+      <div class="a"><p>কাজবন্ধুতে ভুয়া রিভিউ দেওয়া হয় না। প্রতিষ্ঠাতার আগের অভিজ্ঞতা SEOClerks-এ যাচাই করা: RahmanDay, Level 2 সেলার, 63টি সেলস, 4.8/5 রেটিং। এখানকার রিভিউ আসবে শুধু আসল অর্ডার থেকে।</p></div>
+    </details>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>কাজবন্ধু</b> <span class="en">KajBondhu BD</span><br>
+        বাংলাদেশের সার্ভিস মার্কেটপ্লেস<br>
+        প্রতিষ্ঠাতা: Mahbubur Rahman
+      </div>
+      <div>
+        <a href="#categories">ক্যাটাগরি</a><br>
+        <a href="#services">সার্ভিস</a><br>
+        <a href="#how">কীভাবে কাজ করে</a>
+      </div>
+      <div>
+        <a href="#faq">সাধারণ জিজ্ঞাসা</a><br>
+        <a href="https://wa.me/8801843680972" target="_blank" rel="noopener">WhatsApp: +880 1843-680972</a>
+      </div>
+    </div>
+    <p class="fine">কাজবন্ধু এখন প্রাথমিক পর্যায়ে আছে। অনলাইন পেমেন্ট চালু হয়নি; অর্ডারের জন্য WhatsApp-এ যোগাযোগ করুন। কোনো সার্ভিসে ফলাফলের গ্যারান্টি দেওয়া হয় না।</p>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/8801843680972?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%95%E0%A6%BE%E0%A6%9C%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A7%81%20%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87%20%E0%A6%B8%E0%A6%BE%E0%A6%B9%E0%A6%BE%E0%A6%AF%E0%A7%8D%E0%A6%AF%20%E0%A6%A6%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A5%A4" target="_blank" rel="noopener" aria-label="WhatsApp-এ সাহায্য নিন">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+  WhatsApp সাহায্য
+</a>
+
+<script>
+var WA = "https://wa.me/8801843680972?text=";
+function waLink(msg){ return WA + encodeURIComponent(msg); }
+
+var ICONS = {
+  seo:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M8 11l2 2 4-4"/></svg>',
+  gbp:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>',
+  logo:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>',
+  web:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01"/></svg>',
+  video:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor" stroke="none"/></svg>',
+  writing:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5Z"/></svg>'
+};
+
+var CATEGORIES = [
+  {id:"seo",    name:"SEO ও লিংক বিল্ডিং", en:"SEO & Link Building", live:true},
+  {id:"gbp",    name:"Google Business Profile", en:"লোকাল ব্যবসার জন্য", live:true},
+  {id:"logo",   name:"লোগো ও ডিজাইন", en:"Logo & Design", live:false},
+  {id:"web",    name:"ওয়েবসাইট / WordPress", en:"Website & WordPress", live:false},
+  {id:"video",  name:"ভিডিও এডিটিং", en:"Video Editing", live:false},
+  {id:"writing",name:"লেখালেখি ও অনুবাদ", en:"Writing & Translation", live:false}
+];
+
+var SERVICES = [
+  {
+    id:"guest-post", cat:"seo", catLabel:"SEO · Link Building",
+    title:"Guest Post Backlink Service",
+    desc:"আপনার ওয়েবসাইটের জন্য প্রাসঙ্গিক ওয়েবসাইটে guest post প্রকাশ ও মানসম্মত backlink। লেখা ও প্রকাশের পুরো প্রক্রিয়া আমরা সামলাব।",
+    keywords:"guest post backlink seo link building গেস্ট পোস্ট ব্যাকলিংক",
+    note:"ওয়েবসাইটের নিজস্ব ফি থাকলে আলাদা — অর্ডারের আগে জানানো হবে। র‍্যাংকিংয়ের গ্যারান্টি নয়।",
+    packages:[
+      {name:"Basic", price:4200, features:["1টি guest post প্রকাশ","প্রাসঙ্গিক ওয়েবসাইট বাছাই","লেখা (article) অন্তর্ভুক্ত","লাইভ লিংকের রিপোর্ট"]},
+      {name:"Standard", price:7800, features:["2টি guest post প্রকাশ","প্রাসঙ্গিক ওয়েবসাইট বাছাই","লেখা (article) অন্তর্ভুক্ত","লাইভ লিংকের বিস্তারিত রিপোর্ট","1 বার রিভিশন"]},
+      {name:"Premium", price:11400, features:["3টি guest post প্রকাশ","ভালো মানের ওয়েবসাইটে অগ্রাধিকার","লেখা (article) অন্তর্ভুক্ত","বিস্তারিত রিপোর্ট ও পরামর্শ","2 বার রিভিশন"]}
+    ]
+  },
+  {
+    id:"profile-backlinks", cat:"seo", catLabel:"SEO · Link Building",
+    title:"Profile Backlinks Service",
+    desc:"বিশ্বস্ত ওয়েবসাইটে প্রোফাইল তৈরি করে আপনার ব্যবসা/ওয়েবসাইটের লিংক বসানো — অনলাইন উপস্থিতি ও ব্র্যান্ডের ভিত্তি শক্ত করতে।",
+    keywords:"profile backlinks seo link building প্রোফাইল ব্যাকলিংক",
+    note:"সব প্রোফাইলের লিংকসহ রিপোর্ট দেওয়া হবে। র‍্যাংকিংয়ের গ্যারান্টি নয়।",
+    packages:[
+      {name:"Basic", price:3000, features:["20টি profile backlink","বিশ্বস্ত ওয়েবসাইটে প্রোফাইল","সব লিংকের রিপোর্ট"]},
+      {name:"Standard", price:5400, features:["50টি profile backlink","বিশ্বস্ত ওয়েবসাইটে প্রোফাইল","সব লিংকের বিস্তারিত রিপোর্ট","1 বার রিভিশন"]},
+      {name:"Premium", price:9000, features:["100টি profile backlink","বিশ্বস্ত ওয়েবসাইটে প্রোফাইল","বিস্তারিত রিপোর্ট ও পরামর্শ","2 বার রিভিশন"]}
+    ]
+  },
+  {
+    id:"gbp", cat:"gbp", catLabel:"Google Business Profile",
+    title:"Google Business Profile Setup & Optimization",
+    desc:"Google Maps ও Search-এ আপনার দোকান/ব্যবসা যেন ঠিকভাবে দেখায় — প্রোফাইল তৈরি, সাজানো ও অপটিমাইজ করা।",
+    keywords:"google business profile gbp maps local seo গুগল প্রোফাইল লোকাল",
+    note:"ভেরিফিকেশন Google-এর নিয়ম অনুযায়ী হবে; আপনার সহযোগিতা লাগতে পারে।",
+    packages:[
+      {name:"Basic", price:2500, features:["প্রোফাইল সেটআপ / অডিট","সঠিক ক্যাটাগরি ও তথ্য বসানো","ছবি ও বিবরণ সাজানো"]},
+      {name:"Standard", price:5000, features:["সম্পূর্ণ সেটআপ ও অপটিমাইজেশন","ক্যাটাগরি, সার্ভিস ও ছবি সাজানো","প্রথম পোস্ট তৈরি করে দেওয়া","রিভিউ চাওয়ার সহজ উপায়"]},
+      {name:"Premium", price:10000, features:["সম্পূর্ণ সেটআপ ও অপটিমাইজেশন","ক্যাটাগরি, সার্ভিস ও ছবি সাজানো","পোস্ট ও রিভিউ উত্তরের টেমপ্লেট","1 মাসের নির্দেশনা ও সাপোর্ট"]}
+    ]
+  }
+];
+
+var state = { cat:"all", q:"" };
+var catGrid = document.getElementById("catGrid");
+var svcGrid = document.getElementById("svcGrid");
+var emptyState = document.getElementById("emptyState");
+var resultCount = document.getElementById("resultCount");
+var searchInput = document.getElementById("searchInput");
+
+function fmt(n){ return "৳" + n.toLocaleString("en-IN"); }
+
+function renderCats(){
+  var all = [{id:"all",name:"সব সার্ভিস",en:"All Services",live:true}].concat(CATEGORIES);
+  catGrid.innerHTML = all.map(function(c){
+    var icon = c.id==="all"
+      ? '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>'
+      : ICONS[c.id];
+    var tag = c.id==="all" ? "" :
+      (c.live ? '<span class="tag tag-live">এখন পাওয়া যাচ্ছে</span>'
+              : '<span class="tag tag-soon">শীঘ্রই আসছে</span>');
+    return '<button type="button" class="cat" data-cat="'+c.id+'" aria-pressed="'+(state.cat===c.id)+'">'
+      + '<span class="ic" aria-hidden="true">'+icon+'</span>'
+      + '<b>'+c.name+'</b><span class="en">'+c.en+'</span><br>'+tag+'</button>';
+  }).join("");
+  catGrid.querySelectorAll(".cat").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      state.cat = btn.getAttribute("data-cat");
+      renderCats(); renderServices();
+      document.getElementById("services").scrollIntoView({behavior:"smooth"});
+    });
+  });
+}
+
+function cardHTML(s){
+  var tabs = s.packages.map(function(p,i){
+    return '<button type="button" role="tab" data-i="'+i+'" aria-selected="'+(i===1)+'">'+p.name+'</button>';
+  }).join("");
+  return '<article class="card" data-id="'+s.id+'">'
+    + '<span class="catline en">'+s.catLabel+'</span>'
+    + '<h3 class="en">'+s.title+'</h3>'
+    + '<p class="desc">'+s.desc+'</p>'
+    + '<div class="seller"><span class="avatar" aria-hidden="true">M</span>'
+    +   '<span><b class="en">Mahbubur Rahman</b><span>SEOClerks Level 2 · 63 sales · 4.8/5</span></span>'
+    +   '<span class="verified">✓ যাচাই করা</span></div>'
+    + '<div class="tabs" role="tablist" aria-label="প্যাকেজ বেছে নিন">'+tabs+'</div>'
+    + '<div class="price"><b class="p-price"></b><span class="p-name"></span></div>'
+    + '<ul class="feat"></ul>'
+    + '<a class="btn btn-wa order" target="_blank" rel="noopener">WhatsApp-এ অর্ডার করুন</a>'
+    + '<p class="note">'+s.note+'</p>'
+    + '</article>';
+}
+
+function setPackage(card, s, i){
+  var p = s.packages[i];
+  card.querySelectorAll(".tabs button").forEach(function(b,j){
+    b.setAttribute("aria-selected", String(j===i));
+  });
+  card.querySelector(".p-price").textContent = fmt(p.price);
+  card.querySelector(".p-name").textContent = p.name + " প্যাকেজ";
+  card.querySelector(".feat").innerHTML = p.features.map(function(f){return "<li>"+f+"</li>";}).join("");
+  var msg = "আসসালামু আলাইকুম, আমি কাজবন্ধু থেকে এই সার্ভিসটি অর্ডার করতে চাই:\n"
+    + s.title + " — " + p.name + " প্যাকেজ (" + fmt(p.price) + ")\nবিস্তারিত জানাবেন প্লিজ।";
+  card.querySelector(".order").href = waLink(msg);
+}
+
+function renderServices(){
+  var q = state.q.trim().toLowerCase();
+  var list = SERVICES.filter(function(s){
+    var catOk = state.cat==="all" || s.cat===state.cat;
+    var qOk = !q || (s.title+" "+s.desc+" "+s.keywords+" "+s.catLabel).toLowerCase().indexOf(q) > -1;
+    return catOk && qOk;
+  });
+  svcGrid.innerHTML = list.map(cardHTML).join("");
+  list.forEach(function(s){
+    var card = svcGrid.querySelector('[data-id="'+s.id+'"]');
+    setPackage(card, s, 1);
+    card.querySelectorAll(".tabs button").forEach(function(b){
+      b.addEventListener("click", function(){ setPackage(card, s, Number(b.getAttribute("data-i"))); });
+    });
+  });
+  var catObj = CATEGORIES.filter(function(c){return c.id===state.cat;})[0];
+  if(list.length){
+    emptyState.hidden = true;
+    resultCount.textContent = list.length + "টি সার্ভিস";
+  } else {
+    emptyState.hidden = false;
+    resultCount.textContent = "0টি সার্ভিস";
+    if(q){
+      document.getElementById("emptyTitle").textContent = "“" + state.q.trim() + "” — এমন সার্ভিস পাওয়া যায়নি";
+      document.getElementById("emptyText").textContent = "অন্য শব্দে খুঁজে দেখুন, অথবা WhatsApp-এ জানান কী কাজ দরকার — আমরা সাহায্য করার চেষ্টা করব।";
+    } else if(catObj){
+      document.getElementById("emptyTitle").textContent = catObj.name + " — শীঘ্রই আসছে";
+      document.getElementById("emptyText").textContent = "এই ক্যাটাগরিতে যাচাই করা সেলার যোগ করা হচ্ছে। আপনার এই কাজটি দরকার হলে WhatsApp-এ জানান — অথবা আপনি এই কাজের সেলার হলে প্রথমদের একজন হয়ে যোগ দিন।";
+    }
+  }
+}
+
+document.getElementById("searchForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  state.q = searchInput.value;
+  renderServices();
+  document.getElementById("services").scrollIntoView({behavior:"smooth"});
+});
+searchInput.addEventListener("input", function(){ state.q = searchInput.value; renderServices(); });
+document.querySelectorAll(".popular button").forEach(function(b){
+  b.addEventListener("click", function(){
+    searchInput.value = b.getAttribute("data-q");
+    state.q = searchInput.value; state.cat = "all";
+    renderCats(); renderServices();
+    document.getElementById("services").scrollIntoView({behavior:"smooth"});
+  });
+});
+document.getElementById("playBtn").addEventListener("click", function(){
+  document.getElementById("videoMsg").hidden = false;
+});
+
+renderCats();
+renderServices();
+</script>
+</body>
+</html>
